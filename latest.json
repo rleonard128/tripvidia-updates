@@ -1,1 +1,1 @@
-{"version": "1.5.5", "sha256": "9f0d26b919c63e5c2dd86a4e08c2070ba2a0a9ee0523835ce9a8a030076991e9", "patch": {"from": "1.5.4", "asset": "TripVidia-Patch-1.5.4-to-1.5.5.exe", "sha256": "0f44814a665dc59ecb1d7455abac50670e5870ea1015ff6bec1b000a010f3030", "size": 26210343}}
+{"version": "1.5.6", "sha256": "434dcc6ca4cc36e6f3e9aff584abb2fe07141e5760ee321b6ba4a474cf7f14ed", "patch": {"from": "1.5.5", "asset": "TripVidia-Patch-1.5.5-to-1.5.6.exe", "sha256": "a1ad9fbedba508a040ee367062c8ee0ad6b8cb9c6b70e649ee2854eb1c680902", "size": 26195967}}
